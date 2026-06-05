@@ -1,0 +1,5 @@
+Pandas读取方式大概以下几种：
+(1)read_csv()用于读取文本文件
+2)read_excel(()用于读取文本文件
+3) read_json()用于读取 json 文件
+4)readsql_query()用于读取sql语句
